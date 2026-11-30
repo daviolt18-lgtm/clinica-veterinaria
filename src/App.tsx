@@ -8,6 +8,7 @@ import {
   Mail,
   MapPin,
   Menu,
+  Instagram,
   PawPrint,
   Phone,
   ShieldCheck,
